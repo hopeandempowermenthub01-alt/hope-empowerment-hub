@@ -3,9 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hope &amp; Empowerment Hub | Building Hope, Building Futures</title>
-  <meta name="description" content="Hope & Empowerment Hub is a community-led initiative in Nakivale Refugee Settlement, Uganda, working to expand digital education, creativity and opportunities for young people and underserved communities.">
+  <title>Hope &amp; Empowerment Hub Uganda | HOP.E HUB</title>
+  <meta name="description" content="Hope & Empowerment Hub (HOP.E HUB) is a community-led initiative in Nakivale Refugee Settlement, Isingiro District, Uganda, expanding digital education, creativity and opportunities for young people and underserved communities.">
   <meta name="theme-color" content="#12345a">
+  <meta property="og:title" content="Hope &amp; Empowerment Hub | Building Hope, Building Futures">
+  <meta property="og:description" content="Community-led digital education, creativity and youth empowerment in Nakivale Refugee Settlement, Uganda.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hopeandempowermenthub01-alt.github.io/hope-empowerment-hub/">
   <style>
     :root {
       --blue: #12345a;
@@ -20,11 +24,12 @@
     html { scroll-behavior: smooth; scroll-padding-top: 120px; }
     body { font-family: Arial, Helvetica, sans-serif; color: var(--text); line-height: 1.7; background: var(--white); }
     a { text-decoration: none; }
+    img { max-width: 100%; }
     .container { width: 90%; max-width: 1150px; margin: auto; }
     header { background: var(--white); box-shadow: 0 2px 12px rgba(0,0,0,.07); position: sticky; top: 0; z-index: 100; }
     .navbar { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 12px 0; }
     .brand { display: flex; align-items: center; gap: 10px; color: var(--blue); font-weight: bold; font-size: 18px; line-height: 1.25; }
-    .brand-mark { width: 45px; height: 45px; border-radius: 12px; background: var(--green); color: white; display: grid; place-items: center; font-size: 17px; flex-shrink: 0; }
+    .brand-logo { width: 55px; height: 55px; object-fit: contain; flex-shrink: 0; }
     .brand small { display: block; font-size: 10px; color: var(--green); letter-spacing: 1px; margin-top: 3px; }
     nav { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px 18px; }
     nav a { color: var(--blue); font-size: 13px; font-weight: bold; }
@@ -82,6 +87,8 @@
     footer { background: #0b2038; color: white; padding: 35px 0; text-align: center; }
     footer p { color: #d1dce7; font-size: 14px; margin: 6px 0; }
     footer a { color: #a7e4bd; }
+    footer .brand { color: white; }
+    footer .brand small { color: #a7e4bd; }
     @media (max-width: 900px) {
       .navbar { flex-direction: column; }
       nav { gap: 10px 15px; }
@@ -105,7 +112,7 @@
 <header>
   <div class="container navbar">
     <a class="brand" href="#home" aria-label="Hope and Empowerment Hub home">
-      <img src="Screenshot_20261212_213153_Gallery.jpg" alt="Hope &amp; Empowerment Hub Logo" style="width:55px;height:55px;object-fit:contain;flex-shrink:0;">
+      <img class="brand-logo" src="Screenshot_20261212_213153_Gallery.jpg" alt="Hope &amp; Empowerment Hub official logo">
       <span>Hope &amp; Empowerment Hub<small>BUILDING HOPE, BUILDING FUTURES</small></span>
     </a>
     <nav aria-label="Main navigation">
@@ -132,7 +139,7 @@
         </div>
       </div>
       <div class="hero-image">
-        <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Young people in a learning environment" fetchpriority="high">
+        <img src="youth-digital-learning.jpg" alt="Young people taking part in a HOP.E HUB learning activity" fetchpriority="high">
       </div>
     </div>
   </section>
@@ -140,7 +147,7 @@
   <section class="section" id="about">
     <div class="container about-grid">
       <div class="about-image">
-        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Digital technology and learning" loading="lazy">
+        <img src="community-digital-session.jpg" alt="Community members participating in a digital learning session" loading="lazy">
       </div>
       <div class="about-text">
         <div class="label">Who We Are</div>
@@ -162,21 +169,21 @@
       </div>
       <div class="program-grid">
         <article class="program-card">
-          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Computer technology and digital learning" loading="lazy">
+          <img src="youth-digital-learning.jpg" alt="Young people learning digital skills" loading="lazy">
           <div class="card-content">
             <h3>Youth Rising</h3>
             <p>Youth Rising aims to help young people aged 12–18 in Nakivale Refugee Settlement access basic computer skills, Microsoft Office and introductory photography. The program seeks to encourage digital literacy, creativity, confidence and access to future learning opportunities.</p>
           </div>
         </article>
         <article class="program-card">
-          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Creative work and learning" loading="lazy">
+          <img src="youth-photography-training.jpg" alt="Practical photography and media training" loading="lazy">
           <div class="card-content">
             <h3>EmpowerMedia</h3>
             <p>EmpowerMedia aims to equip young people aged 16–30 with practical skills in photography, videography, graphic design, photo editing, video editing and Microsoft Office. Through hands-on learning, participants can develop their creativity and build skills for future education and work opportunities.</p>
           </div>
         </article>
         <article class="program-card">
-          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Students learning in an educational setting" loading="lazy">
+          <img src="youth-camera-practice.jpg" alt="Young people practising camera skills" loading="lazy">
           <div class="card-content">
             <h3>Digital Education</h3>
             <p>Digital Education aims to expand access to basic computer skills and digital literacy for children and young people in underserved communities. Through introductory computer learning and practical digital activities, the initiative seeks to build knowledge, confidence and access to future educational opportunities.</p>
@@ -285,8 +292,8 @@
 
 <footer>
   <div class="container">
-    <div class="brand" style="justify-content:center;color:white;margin-bottom:15px;">
-      <span class="brand-mark">H<span style="color:#a7e4bd;">&amp;</span>E</span>
+    <div class="brand" style="justify-content:center;margin-bottom:15px;">
+      <img class="brand-logo" src="Screenshot_20261212_213153_Gallery.jpg" alt="Hope &amp; Empowerment Hub official logo">
       <span>Hope &amp; Empowerment Hub<small>BUILDING HOPE, BUILDING FUTURES</small></span>
     </div>
     <p>Education. Creativity. Empowerment. Opportunity.</p>
